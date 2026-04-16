@@ -1,0 +1,12 @@
+products = {
+    "phone": ["charger", "earphones", "phone case"],
+    "laptop": ["mouse", "keyboard", "laptop bag"],
+    "tv": ["soundbar", "hdmi cable", "tv stand"]
+}
+
+user_input = input("Enter a product: ")
+
+if user_input in products:
+    print("Recommended products:", products[user_input])
+else:
+    print("No recommendations found")
